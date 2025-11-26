@@ -1,0 +1,14 @@
+C:\Users\dawnbuild\Desktop\Dev AREA\BelajarCS\BelajarCSTugasGL\bin\Debug\net9.0\BelajarCSTugasGL.exe
+C:\Users\dawnbuild\Desktop\Dev AREA\BelajarCS\BelajarCSTugasGL\bin\Debug\net9.0\BelajarCSTugasGL.deps.json
+C:\Users\dawnbuild\Desktop\Dev AREA\BelajarCS\BelajarCSTugasGL\bin\Debug\net9.0\BelajarCSTugasGL.runtimeconfig.json
+C:\Users\dawnbuild\Desktop\Dev AREA\BelajarCS\BelajarCSTugasGL\bin\Debug\net9.0\BelajarCSTugasGL.dll
+C:\Users\dawnbuild\Desktop\Dev AREA\BelajarCS\BelajarCSTugasGL\bin\Debug\net9.0\BelajarCSTugasGL.pdb
+C:\Users\dawnbuild\Desktop\Dev AREA\BelajarCS\BelajarCSTugasGL\obj\Debug\net9.0\BelajarCSTugasGL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dawnbuild\Desktop\Dev AREA\BelajarCS\BelajarCSTugasGL\obj\Debug\net9.0\BelajarCSTugasGL.AssemblyInfoInputs.cache
+C:\Users\dawnbuild\Desktop\Dev AREA\BelajarCS\BelajarCSTugasGL\obj\Debug\net9.0\BelajarCSTugasGL.AssemblyInfo.cs
+C:\Users\dawnbuild\Desktop\Dev AREA\BelajarCS\BelajarCSTugasGL\obj\Debug\net9.0\BelajarCSTugasGL.csproj.CoreCompileInputs.cache
+C:\Users\dawnbuild\Desktop\Dev AREA\BelajarCS\BelajarCSTugasGL\obj\Debug\net9.0\BelajarCSTugasGL.dll
+C:\Users\dawnbuild\Desktop\Dev AREA\BelajarCS\BelajarCSTugasGL\obj\Debug\net9.0\refint\BelajarCSTugasGL.dll
+C:\Users\dawnbuild\Desktop\Dev AREA\BelajarCS\BelajarCSTugasGL\obj\Debug\net9.0\BelajarCSTugasGL.pdb
+C:\Users\dawnbuild\Desktop\Dev AREA\BelajarCS\BelajarCSTugasGL\obj\Debug\net9.0\BelajarCSTugasGL.genruntimeconfig.cache
+C:\Users\dawnbuild\Desktop\Dev AREA\BelajarCS\BelajarCSTugasGL\obj\Debug\net9.0\ref\BelajarCSTugasGL.dll
